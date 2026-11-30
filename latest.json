@@ -1,11 +1,11 @@
 {
   "version": "1.0.6",
   "download_url": "https://github.com/hasan-70/ZeroPoint-Updates/releases/download/v1.0.6/ZeroPoint-1.0.6.exe",
-  "sha256": "HASH_OF_1.0.6_EXE",
+  "sha256": "DEC293335C976EB92738704858B8F7BFAC0C320E28140905595D89DD03AE2D90",
   "delta": {
     "from_version": "1.0.5",
     "url": "https://github.com/hasan-70/ZeroPoint-Updates/releases/download/v1.0.6/ZeroPoint-1.0.5-to-1.0.6.bsdiff",
     "sha256": "HASH_OF_BSDIFF",
-    "base_sha256": "HASH_OF_1.0.5_EXE"
+    "base_sha256": "98C6551A812D19A774017A624C5D0F264EB3879192539BB3B21B5CF169B37B6A"
   }
 }
