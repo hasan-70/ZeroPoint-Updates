@@ -1,11 +1,5 @@
 {
-  "manifest": {
-    "schema": 1,
-    "version": "1.0.10",
-    "file_name": "ZeroPoint.exe",
-    "size": 121949696,
-    "sha256": "d626adfc8354794a58f9d97e4d6649081ab006b24c83a9bcfef9b305e8343d15",
-    "download_url": "https://github.com/hasan-70/ZeroPoint-Updates/releases/download/v1.0.10/ZeroPoint.exe"
-  },
-  "signature": "XfujYD9TjEiWoiODN7G5NQx7vuUeCqY/Umn2+apB7agGoQsJ29ExLCNkQlci+v8zNIz+AebaLH41Q4QRbyZ5CQ=="
+  "version": "1.0.9",
+  "download_url": "https://github.com/hasan-70/ZeroPoint-Updates/releases/download/v1.0.0/ZeroPoint.exe",
+  "sha256": "REPLACE_WITH_THE_64_CHARACTER_SHA256_HASH"
 }
